@@ -1,0 +1,12 @@
+node_modules/
+.awg/
+*.log
+.env
+.env.*
+coverage/
+.pi-crypto-gate/
+
+# zk build artifacts (regenerate with: npm run zk:build)
+zk/build/
+zk/contracts/out/
+zk/contracts/cache/
